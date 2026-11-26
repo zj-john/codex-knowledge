@@ -47,7 +47,7 @@ description: "Codex 团队实践指南，整理 AGENTS.md、PR、排障、知识
 
 ## 共享规则与个人偏好
 
-团队的共同规则建议放进 `AGENTS.md`，例如项目结构、命令、测试要求、目录边界和安全红线。个人本机路径、私有工具习惯、临时限制和回复偏好，可以放进已加入 ignore 的 `AGENTS.override.md`。`AGENTS.local.md` 不是 Codex 默认识别的文件名；如需使用，请参考 [团队共享规则和本地私有规则](/advanced/02-agents-md.html#团队共享规则和本地私有规则) 把它加入 `project_doc_fallback_filenames`，或通过经过审查的社区工具加载。
+团队的共同规则建议放进 `AGENTS.md`，例如项目结构、命令、测试要求、目录边界和安全红线。个人本机路径、私有工具习惯、临时限制和回复偏好，可以放进已加入 ignore 的 `AGENTS.override.md`。`AGENTS.local.md` 不是 Codex 默认识别的文件名；如需使用，请参考 [团队共享规则和本地私有规则](./02-agents-md.md#团队共享规则和本地私有规则) 把它加入 `project_doc_fallback_filenames`，或通过经过审查的社区工具加载。
 
 除了 `AGENTS.md` 中的文字规则，团队还可以通过仓库中的 `.codex/config.toml`、`.codex/rules/` 和 `.codex/skills/` 共享默认配置、命令规则和可复用工作流。如果管理员需要强制审批、沙箱或可用权限边界，应使用托管配置或 `requirements.toml`，不要只依赖项目中的建议性规则。
 
