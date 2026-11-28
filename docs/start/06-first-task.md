@@ -19,7 +19,7 @@ description: "用 Codex 完成第一个任务的入门教程，带你选择工�
 文件夹路径中尽量不要包含中文，避免部分工具出现兼容性问题。
 :::
 
-![新建本地文件夹](https://cdn.canghecode.com/codexguide/docs/images/codex-first-task-local-folder.png)
+![新建本地文件夹](../images/codex-first-task-local-folder.png)
 
 ## 第二步：选择工作位置和聊天方式
 
@@ -35,19 +35,19 @@ description: "用 Codex 完成第一个任务的入门教程，带你选择工�
 
 选择使用项目后，点击项目旁边的“+”按钮，进入创建项目窗口。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012151724897.png)
+![点击项目列表旁的加号](../images/tutorial-screenshots/first-task-01.webp)
 
 选择“在此电脑上添加文件夹”，然后选中第一步创建的文件夹。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012151834078.png)
+![创建项目时的源文件夹选项](../images/tutorial-screenshots/first-task-02.webp)
 
 确认文件夹无误后，点击“创建项目”。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012151941760.png)
+![为项目添加本地练习文件夹](../images/tutorial-screenshots/first-task-03.webp)
 
 项目创建完成后，对话框左下角会显示当前工作目录。确认路径正确，就可以开始输入任务了。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012152122277.png)
+![在新项目里打开 Codex 对话](../images/tutorial-screenshots/first-task-04.webp)
 
 
 ## 第四步：输入任务描述，开始执行
@@ -77,14 +77,14 @@ description: "用 Codex 完成第一个任务的入门教程，带你选择工�
 
 随着对话内容增加，Codex 会持续管理当前聊天的上下文。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012152456394.png)
+![在输入框查看上下文用量](../images/tutorial-screenshots/first-task-05.webp)
 
 
 ::: info 什么是上下文窗口？
 上下文窗口决定模型在当前任务中一次能够处理多少内容。长对话中的历史消息、文件内容和工具结果都会占用上下文，但 Codex 也可能对较早内容进行整理。与其等到上下文接近上限，更推荐为每个独立目标创建一个新聊天，让任务保持聚焦。在同一个本地项目中，新聊天仍可访问项目连接的文件夹，但不会继承其他聊天的完整对话记录。
 :::
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012152547086.png)
+![在项目菜单中查看工作目录](../images/tutorial-screenshots/first-task-06.webp)
 
 
 如果使用的是"对话"模式而非项目，新建对话时需要重新指定工作目录，两个对话之间也是相互隔离的，不方便统一管理。这也是推荐使用项目的主要原因之一。

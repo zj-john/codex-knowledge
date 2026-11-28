@@ -402,7 +402,7 @@ Work Cloud 本地访问、dots 和本地 Codex 对托管 Hook 的支持范围各
 
 ## 审查与信任
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012092858923.png)
+![审查与信任的界面截图](../images/tutorial-screenshots/hooks-01.webp)
 
 非托管 command Hook 在运行前需要被审查和信任。Codex 会根据 Hook 当前定义计算 hash；Hook 修改后，会重新进入待审查状态，在信任前会被跳过。
 

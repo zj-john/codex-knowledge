@@ -14,15 +14,15 @@ Codex 现在支持通过 Android 和 iOS 上的 ChatGPT App 跟进任务。你�
 
 把 ChatGPT App 更新到最新版，然后在手机端打开 **Codex**。如果你的客户端还显示旧名称 **Remote**，就从 Remote 进入。
 
-![ChatGPT 手机 App 中的 Codex 入口](https://cdn.canghecode.com/codexguide/docs/images/mobile-codex-ios-app-watermarked-small.jpg)
+![ChatGPT 手机 App 中的 Codex 入口](../images/mobile-codex-ios-app-watermarked-small.jpg)
 
 连接电脑上的 ChatGPT 桌面 App：
 
-![手机端连接 ChatGPT 桌面 App](https://cdn.canghecode.com/codexguide/docs/images/mobile-codex-connect-desktop-watermarked-small.jpg)
+![手机端连接 ChatGPT 桌面 App](../images/mobile-codex-connect-desktop-watermarked-small.jpg)
 
 连接成功后，在 ChatGPT 里打开 Codex，选择对应的电脑和项目就能用。
 
-![在 ChatGPT 手机 App 中打开 Codex](https://cdn.canghecode.com/codexguide/docs/images/mobile-codex-chatgpt-entry-watermarked-small.jpg)
+![在 ChatGPT 手机 App 中打开 Codex](../images/mobile-codex-chatgpt-entry-watermarked-small.jpg)
 
 ## 它能做什么
 

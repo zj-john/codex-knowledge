@@ -24,13 +24,13 @@ description: "Codex 与 Playwright MCP 案例，说明如何让 AI 操作浏览�
 codex mcp add playwright npx @playwright/mcp@latest
 ```
 
-![playwright-mcp-add-command](https://cdn.canghecode.com/codexguide/docs/images/playwright-mcp-add-command.png)
+![playwright-mcp-add-command](../images/playwright-mcp-add-command.png)
 
 **验证安装是否成功：** 进入 Codex，使用 `/mcp` 命令列出当前已经安装的 MCP 服务列表。
 
-![playwright-mcp-server-list](https://cdn.canghecode.com/codexguide/docs/images/playwright-mcp-server-list.png)
+![playwright-mcp-server-list](../images/playwright-mcp-server-list.png)
 
-![playwright-mcp-list-command](https://cdn.canghecode.com/codexguide/docs/images/playwright-mcp-list-command.png)
+![playwright-mcp-list-command](../images/playwright-mcp-list-command.png)
 
 ---
 
@@ -48,7 +48,7 @@ codex mcp add playwright npx @playwright/mcp@latest
 请打开浏览器，到百度搜索"什么是 MCP"，选择两篇优质内容阅读，并整理成一个 markdown 文件保存在当前目录。
 ```
 
-![playwright-mcp-browser-search-prompt](https://cdn.canghecode.com/codexguide/docs/images/playwright-mcp-browser-search-prompt.png)
+![playwright-mcp-browser-search-prompt](../images/playwright-mcp-browser-search-prompt.png)
 
 在执行过程中，需要我们放开一些权限，让它去调用相关工具。比如：
 
@@ -58,19 +58,19 @@ codex mcp add playwright npx @playwright/mcp@latest
 
 > 这些操作在未授权的情况下，需要**手动放行**。
 
-![playwright-mcp-permission-prompt](https://cdn.canghecode.com/codexguide/docs/images/playwright-mcp-permission-prompt.png)
+![playwright-mcp-permission-prompt](../images/playwright-mcp-permission-prompt.png)
 
 在执行过程中，你确实会发现它打开了浏览器，并且搜索了相关内容，还打开了两篇文章，这些都是可以看到的。
 
-![playwright-mcp-baidu-search-results](https://cdn.canghecode.com/codexguide/docs/images/playwright-mcp-baidu-search-results.png)
+![playwright-mcp-baidu-search-results](../images/playwright-mcp-baidu-search-results.png)
 
 最终它会把得到的结果总结输出给我们，然后**写入到本地的 Markdown 文件**里。
 
-![playwright-mcp-collected-search-summary](https://cdn.canghecode.com/codexguide/docs/images/playwright-mcp-collected-search-summary.png)
+![playwright-mcp-collected-search-summary](../images/playwright-mcp-collected-search-summary.png)
 
 Codex 根据搜索到的两篇文章的内容进行总结，给我们进行相关的阐述说明。
 
-![playwright-mcp-markdown-file-created](https://cdn.canghecode.com/codexguide/docs/images/playwright-mcp-markdown-file-created.png)
+![playwright-mcp-markdown-file-created](../images/playwright-mcp-markdown-file-created.png)
 
 ---
 

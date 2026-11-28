@@ -26,7 +26,7 @@ description: "Codex 权限管理指南，说明权限档案、文件访问、命
 3. `Full access`（完全访问）
 4. 命名或自定义权限档案
 
-![image.png](https://cdn.canghecode.com/yanyan/20261010165505728.png)
+![权限选择器的界面截图](../images/tutorial-screenshots/permissions-security-01.webp)
 
 对于 CLI 而言，权限配置的细粒度和复杂度都会更高。这里不做展开。
 
@@ -74,7 +74,7 @@ approvals_reviewer = "auto_review"
 
 审核时，Codex 会重点检查是否存在泄露数据、读取凭据、削弱安全设置或破坏文件等风险。风险较低的操作可以自动通过；风险过高或明确违反规则的操作会被拒绝。如果自动审核失败或超时，这次操作也不会执行。
 
-![Codex App 自动审核拒绝高风险操作示例](https://cdn.canghecode.com/codexguide/docs/images/codex-app-auto-review-rejection-watermarked-small.png)
+![Codex App 自动审核拒绝高风险操作示例](../images/codex-app-auto-review-rejection-watermarked-small.png)
 
 **适用场景：**
 
@@ -123,7 +123,7 @@ approval_policy = "never"
 | `sandbox_workspace_write.writable_roots` | 给 `workspace-write` 增加可写目录 | 需要跨目录工作时优先考虑 |
 | `sandbox_workspace_write.network_access` | 允许 `workspace-write` 沙盒中的命令访问网络 | 为本地命令开放网络访问 |
 
-![image.png](https://cdn.canghecode.com/yanyan/20261010172206267.png)
+![自定义配置的界面截图](../images/tutorial-screenshots/permissions-security-02.webp)
 
 `approval_policy` 还支持 granular 配置，可以分别控制沙盒升级、rules、MCP、`request_permissions` 和 skill script 等审批。旧值 `untrusted` 已不再支持，`on-failure` 已弃用。
 
@@ -134,7 +134,7 @@ approval_policy = "never"
 ::: warning 这不是 App 里的独立设置入口
 目前 ChatGPT App 的“配置”页面主要展示批准策略、沙盒设置和网页搜索等常用选项。下面介绍的权限档案通常不会以单独的表单或菜单出现，需要点击页面右上角的“打开 `config.toml`”，再手动写入配置。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261010172803005.png)
+![高级：权限档案（Beta）的界面截图](../images/tutorial-screenshots/permissions-security-03.webp)
 
 权限档案要求本地 Codex 版本为 `0.138.0` 或更高。如果 `config.toml` 中仍有 `sandbox_mode` 或 `[sandbox_workspace_write]`，Codex 会继续使用传统沙盒配置，下面的 `default_permissions` 不会生效。普通用户暂时可以跳过本节，继续使用 App 中已有的“批准策略”和“沙盒设置”。
 :::

@@ -37,13 +37,13 @@ Codex 支持连接手机端 ChatGPT App，连接后可以在手机上查看和�
 
 打开 ChatGPT App，点击左上角头像 → 向下滑动找到「安全」→ 点击「验证器应用」。
 
-![安全设置](https://cdn.canghecode.com/yanyan/20260527154702248.png)
+![安全设置](../images/tutorial-screenshots/android-remote-control-01.webp)
 
-![验证器应用|96](https://cdn.canghecode.com/yanyan/20260527154950497.png)
+![验证器应用](../images/tutorial-screenshots/android-remote-control-02.webp)
 
 将显示的验证码复制到验证器应用（推荐 Google Authenticator 或 Microsoft Authenticator），然后输入返回的 6 位动态验证码。
 
-![输入验证码](https://cdn.canghecode.com/yanyan/20260527155059740.png)
+![输入验证码](../images/tutorial-screenshots/android-remote-control-03.webp)
 
 > 多因素验证可以保护账号安全，同时也是连接 Codex 移动端的必要条件。
 
@@ -53,7 +53,7 @@ Codex 支持连接手机端 ChatGPT App，连接后可以在手机上查看和�
 
 打开 Codex，点击左侧菜单中的「设置 Codex 移动版」→ 点击「开始设置」。
 
-![开始设置](https://cdn.canghecode.com/yanyan/20260527145931186.png)
+![开始设置](../images/tutorial-screenshots/android-remote-control-04.webp)
 
 ---
 
@@ -61,18 +61,18 @@ Codex 支持连接手机端 ChatGPT App，连接后可以在手机上查看和�
 
 在弹出的窗口中选择「安卓」，使用手机自带的扫一扫功能扫描二维码。
 
-![选择安卓](https://cdn.canghecode.com/yanyan/20260527150702223.png)
+选择「安卓」后，电脑端会显示用于当前连接的二维码。请扫描你自己电脑上显示的二维码。
 
 扫码后手机会显示以下界面：
 
-![扫码结果](https://cdn.canghecode.com/yanyan/20260527152034359.png)
+![扫码结果](../images/tutorial-screenshots/android-remote-control-05.webp)
 
 - 还没下载 ChatGPT App → 点击「下载」安装
 - 已下载并登录 → 点击「我已在桌面端登录」
 
 手机端会显示「等待桌面响应」：
 
-![等待响应](https://cdn.canghecode.com/yanyan/20260527152239430.png)
+![等待响应](../images/tutorial-screenshots/android-remote-control-06.webp)
 
 > 此时可能遇到的问题：网络不稳定可能导致连接失败；Mac 电脑的防火墙可能拦截连接。
 
@@ -82,7 +82,7 @@ Codex 支持连接手机端 ChatGPT App，连接后可以在手机上查看和�
 
 连接建立后，点击「授权此设备」完成绑定。
 
-![授权设备](https://cdn.canghecode.com/yanyan/20260527155313105.png)
+![授权设备](../images/tutorial-screenshots/android-remote-control-07.webp)
 
 ---
 
@@ -90,7 +90,7 @@ Codex 支持连接手机端 ChatGPT App，连接后可以在手机上查看和�
 
 连接成功后，电脑端会显示「已连接」状态，同时看到以下选项：
 
-![连接成功](https://cdn.canghecode.com/yanyan/20260527143924648.png)
+![连接成功](../images/tutorial-screenshots/android-remote-control-08.webp)
 
 | 选项 | 作用 | 建议 |
 |------|------|------|
@@ -106,13 +106,13 @@ Codex 支持连接手机端 ChatGPT App，连接后可以在手机上查看和�
 
 **手机端查看：** 打开 ChatGPT App，可以看到电脑端的项目列表。
 
-![手机端项目列表](https://cdn.canghecode.com/yanyan/20260527152442784.png)
+![手机端项目列表](../images/tutorial-screenshots/android-remote-control-09.webp)
 
 **电脑端查看：** 点击 Codex 左下角的手机图标 → 点击「管理连接」→ 查看已连接的安卓设备。
 
-![电脑端管理连接](https://cdn.canghecode.com/yanyan/20260527152745840.png)
+如果电脑端还在显示配对二维码，可在弹窗底部选择「管理连接」。
 
-![已连接设备](https://cdn.canghecode.com/yanyan/20260527153008463.png)
+![已连接设备](../images/tutorial-screenshots/android-remote-control-10.webp)
 
 ---
 
@@ -120,7 +120,7 @@ Codex 支持连接手机端 ChatGPT App，连接后可以在手机上查看和�
 
 ### 连接一直失败怎么办？
 
-![连接失败](https://cdn.canghecode.com/yanyan/20260527153330947.png)
+![连接失败](../images/tutorial-screenshots/android-remote-control-11.webp)
 
 检查以下几点：
 
@@ -130,7 +130,7 @@ Codex 支持连接手机端 ChatGPT App，连接后可以在手机上查看和�
 - 尝试重启 Codex App 和手机 App
 - 在 Mac 端 Codex 内让 GPT 进行修复
 
-![image.png](https://cdn.canghecode.com/yanyan/20260527160714918.png)
+![连接一直失败怎么办？的界面截图](../images/tutorial-screenshots/android-remote-control-12.webp)
 
 ### 连接后手机端看不到项目？
 

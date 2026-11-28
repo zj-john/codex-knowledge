@@ -44,7 +44,7 @@ description: "第一次让 Codex CLI 改代码的教程，说明如何选择低�
 5. 你建议我第一次交给你的低风险任务
 ```
 
-![codex-cli-repo-overview-response](https://cdn.canghecode.com/codexguide/docs/images/codex-cli-repo-overview-response.png)
+![codex-cli-repo-overview-response](../images/codex-cli-repo-overview-response.png)
 
 ## 第二步：给出小任务
 
@@ -74,7 +74,7 @@ description: "第一次让 Codex CLI 改代码的教程，说明如何选择低�
 5. 最后列出来源链接和需要人工补图的位置。
 ```
 
-![codex-cli-small-task-response](https://cdn.canghecode.com/codexguide/docs/images/codex-cli-small-task-response.png)
+![codex-cli-small-task-response](../images/codex-cli-small-task-response.png)
 
 ## 第三步：观察过程
 
@@ -108,7 +108,7 @@ git diff
 4. 是否还有未验证的地方
 ```
 
-![codex-cli-review-diff-result](https://cdn.canghecode.com/codexguide/docs/images/codex-cli-review-diff-result.png)
+![codex-cli-review-diff-result](../images/codex-cli-review-diff-result.png)
 
 ## 第五步：提交前记录
 

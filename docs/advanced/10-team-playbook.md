@@ -10,7 +10,7 @@ description: "Codex 团队实践指南，整理 AGENTS.md、PR、排障、知识
 
 团队使用 Codex 的关键是把规则写清楚、把验证跑起来、把案例沉淀下来。
 
-![Codex 安全边界分层](https://cdn.canghecode.com/codexguide/docs/.vuepress/public/images/codex-safety-layers.svg)
+![Codex 安全边界分层](../images/codex-safety-layers.svg)
 
 ## 团队接入清单
 

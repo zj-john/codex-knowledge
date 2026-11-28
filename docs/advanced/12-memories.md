@@ -93,7 +93,7 @@ Codex 会把配置、会话和 Memories 等本地数据保存在一个叫作 `CO
 
 如果经常处理公司资料、客户信息或其他敏感内容，建议先关闭这个选项。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014143316162.png)
+![在桌面 App 中开启的界面截图](../images/tutorial-screenshots/memories-01.webp)
 
 
 ### 使用 `config.toml` 开启
@@ -117,7 +117,7 @@ memories = true
 /memories
 ```
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014151120539.png)
+![使用 /memories 控制当前聊天的界面截图](../images/tutorial-screenshots/memories-02.webp)
 
 
 打开后，你会看到两个可以分别控制的选项。
@@ -125,7 +125,7 @@ memories = true
 1. 是否允许当前聊天读取以前保存的 Memories。
 2. 是否允许 Codex 从当前聊天中整理出新的 Memories，供以后使用。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014151155821.png)
+![使用 /memories 控制当前聊天的界面截图](../images/tutorial-screenshots/memories-03.webp)
 
 可以把它们理解成两个独立的开关。第一个开关控制“能不能看以前的记忆”，第二个开关控制“要不要记住这次聊天”。你可以只打开其中一个，也可以同时打开或关闭。
 
@@ -203,7 +203,7 @@ Codex 会把 Memories 保存在电脑本地的 `CODEX_HOME` 中。如果没有�
 
 如果确定不再需要当前电脑上保存的记忆，可以在桌面 App 中进入 **Settings > Personalization**，然后选择 **Delete Codex memories**。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014155644452.png)
+![删除 Memories的界面截图](../images/tutorial-screenshots/memories-04.webp)
 
 
 删除前，先确认其中没有以后还会用到的内容。删除后，这些记忆无法直接在 Codex 中恢复，与本地 Memories 相关的 Computer History 数据也可能会被一起清除。

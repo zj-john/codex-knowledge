@@ -20,7 +20,7 @@ Codex 内置了一个宠物系统——**Hatch Pet**。
 
 在对话框中输入 `/`，选择「Hatch Pet」。
 
-![image.png](https://cdn.canghecode.com/yanyan/20260603164239865.png)
+![1. 打开 Hatch Pet的界面截图](../images/tutorial-screenshots/hatch-pet-photo-01.webp)
 
 ---
 
@@ -32,15 +32,15 @@ Codex 内置了一个宠物系统——**Hatch Pet**。
 /Hatch Pet 帮我根据上传的照片生成一个萌系 Q 版的宠物。
 ```
 
-![image.png](https://cdn.canghecode.com/yanyan/20260603165113247.png)
+![2. 上传素材并生成的界面截图](../images/tutorial-screenshots/hatch-pet-photo-02.webp)
 
 Codex 会自动完成风格转换、生成帧数、添加动画效果。
 
-![image.png](https://cdn.canghecode.com/yanyan/20260603165417268.png)
+![2. 上传素材并生成的界面截图](../images/tutorial-screenshots/hatch-pet-photo-03.webp)
 
 生成过程中会显示进度提示：
 
-![image.png](https://cdn.canghecode.com/yanyan/20260603170909630.png)
+![2. 上传素材并生成的界面截图](../images/tutorial-screenshots/hatch-pet-photo-04.webp)
 
 > 生成时间通常需要 1-3 分钟，请耐心等待。
 
@@ -50,17 +50,17 @@ Codex 会自动完成风格转换、生成帧数、添加动画效果。
 
 生成完成后，在「自定义宠物」区域点击选择，专属宠物就诞生了。
 
-![image.png](https://cdn.canghecode.com/yanyan/20260603171016784.png)
+![3. 选择宠物的界面截图](../images/tutorial-screenshots/hatch-pet-photo-05.webp)
 
 最终效果：
 
-![image.png](https://cdn.canghecode.com/yanyan/20260603171438425.png)
+![3. 选择宠物的界面截图](../images/tutorial-screenshots/hatch-pet-photo-06.webp)
 
 生成后的动画效果可以在 Codex 的自定义宠物列表和输出目录中查看。
 
 宠物包输出位置：
 
-![](https://cdn.canghecode.com/yanyan/20260603180110711.png)
+![3. 选择宠物的界面截图](../images/tutorial-screenshots/hatch-pet-photo-07.webp)
 
 ---
 
@@ -72,7 +72,7 @@ Codex 会自动完成风格转换、生成帧数、添加动画效果。
 ~/.codex/pet
 ```
 
-![image.png](https://cdn.canghecode.com/yanyan/20260603174027962.png)
+![4. 分享与安装的界面截图](../images/tutorial-screenshots/hatch-pet-photo-08.webp)
 
 ---
 

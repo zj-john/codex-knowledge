@@ -20,7 +20,7 @@ Skill 和计划任务的职责不同：Skill 定义“怎么做”，计划任�
 - 定期复查会持续变化的项目或研究资料
 - 收到满足指定条件的邮件后自动整理
 
-![image.png](https://cdn.canghecode.com/yanyan/20261010180643171.png)
+![Scheduled tasks（计划任务）的界面截图](../images/tutorial-screenshots/automation-01.webp)
 
 ## 触发方式
 
@@ -30,7 +30,7 @@ Skill 和计划任务的职责不同：Skill 定义“怎么做”，计划任�
    到了你设定的时间，任务就会自动开始。例如：每天早上 9 点检查项目，或者每周五整理一次工作周报。
 
    在桌面端中，打开“设置定时任务”窗口，选择“重复”和“时间”即可。需要更复杂的执行时间时，再使用高级设置。
-![image.png](https://cdn.canghecode.com/yanyan/20261010181626543.png)
+![触发方式的界面截图](../images/tutorial-screenshots/automation-02.webp)
 
 
 2. **按应用事件运行**

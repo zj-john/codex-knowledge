@@ -30,7 +30,7 @@ Computer History 目前只支持 macOS 版 ChatGPT 桌面 App。Windows、Linux 
 
 Computer History 可以根据时间线，帮你找回当时的工作背景。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014164011147.png)
+![继续刚才的工作的界面截图](../images/tutorial-screenshots/computer-history-01.webp)
 
 ### 找到最近看过的内容
 
@@ -40,7 +40,7 @@ Computer History 可以根据时间线，帮你找回当时的工作背景。
 
 Computer History 可以先利用历史记录找到你指的内容。如果还需要读取原文，ChatGPT 或 Codex 会再访问对应的文件、网页或已连接应用。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014164121337.png)
+![找到最近看过的内容的界面截图](../images/tutorial-screenshots/computer-history-02.webp)
 
 ### 整理日报和重复流程
 
@@ -48,7 +48,7 @@ Computer History 可以先利用历史记录找到你指的内容。如果还需
 
 > 按项目列出我今天做过的事，并整理成一份简短日报。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014164150788.png)
+![整理日报和重复流程的界面截图](../images/tutorial-screenshots/computer-history-03.webp)
 
 
 如果某套操作经常重复出现，时间线还可能建议把它制作成 Skill 或自动化任务。你需要先检查建议，再决定是否创建。
@@ -85,7 +85,7 @@ Business 和 Enterprise 工作区默认不开放这项功能，需要管理员�
 
 Computer History 无需获取 macOS 的屏幕录制权限。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014170522323.png)
+![如何开启 Computer History的界面截图](../images/tutorial-screenshots/computer-history-04.webp)
 
 
 ::: tip 设置中找不到 Computer history 怎么办
@@ -107,7 +107,7 @@ Computer History 需要先了解你最近在电脑上做了什么，才能把这
 
 Computer History 会定期整理这些记录。例如，它可以把“打开项目文档、查看群聊反馈、修改方案”等操作，整理成一条便于回顾的文字摘要，并生成本地记忆。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014170645011.png)
+![它会记录什么的界面截图](../images/tutorial-screenshots/computer-history-05.webp)
 
 ### 哪些内容不会记录
 
@@ -130,7 +130,7 @@ Computer History 虽然不保存屏幕截图，但它可能通过 macOS 的辅�
 - **Exclude these apps / websites（排除这些应用或网站）** 表示不记录指定的应用或网站，其他允许的来源仍可以记录。
 - **Include only these apps / websites（仅包含这些应用或网站）** 表示只记录你明确选中的应用或网站。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014171106890.png)
+![选择允许记录的应用和网站的界面截图](../images/tutorial-screenshots/computer-history-06.webp)
 
 
 对初学者来说，第二种方式更容易控制范围。例如，可以先只允许代码编辑器和项目文档，不要一开始就纳入邮箱、聊天软件和网银。
@@ -175,7 +175,7 @@ Computer History 虽然不保存屏幕截图，但它可能通过 macOS 的辅�
 
 可以删除单条记录，也可以清除最近 10 分钟、最近 1 小时、最近 1 天或全部历史。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261014180511707.png)
+![查看和删除历史的界面截图](../images/tutorial-screenshots/computer-history-07.webp)
 
 
 ::: warning

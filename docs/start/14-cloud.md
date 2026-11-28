@@ -22,14 +22,14 @@ CLI 的使用方式见 [CLI 安装与登录](./10-cli-installation.md)，IDE 插
 
 打开 ChatGPT 设置，可以看到 **Codex 云端** 和 **Codex 云端（旧版）** 两个入口。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012174850978.png)
+![新版与旧版 Cloud的界面截图](../images/tutorial-screenshots/cloud-01.webp)
 
 它们目前都可以使用，但用途不同：
 
 - **Codex 云端**：这是目前主要使用的新版功能。你可以在这里创建和管理云端环境，然后通过网页端、移动端或桌面 App 让 Codex 在云端处理任务。每个任务都会在独立的工作区中运行，不会影响其他任务。
 - **Codex 云端（旧版）**：主要用于代码审查，以及 Linear 和 GitHub 集成。OpenAI 已计划在未来停止旧版服务，但目前还没有公布具体时间。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012174427401.png)
+![新版与旧版 Cloud的界面截图](../images/tutorial-screenshots/cloud-02.webp)
 
 下面会先介绍新版 Codex Cloud 的使用方法。旧版的操作步骤和截图仍保留在后文，方便还在使用相关集成的用户查阅。
 
@@ -51,12 +51,12 @@ CLI 的使用方式见 [CLI 安装与登录](./10-cli-installation.md)，IDE 插
 
 在 ChatGPT 网页端或桌面 App 中新建任务，然后依次选择 **Work in > Cloud > Select environment**。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012174725854.png)
+![第 1 步：选择 Cloud 运行模式的界面截图](../images/tutorial-screenshots/cloud-03.webp)
 
 
 这里的 environment，可以简单理解为 Codex 在云端使用的“工作环境”，里面保存了项目仓库、依赖和工具等配置。选择一个已经准备好的环境，就可以开始任务。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012174921105.png)
+![第 1 步：选择 Cloud 运行模式的界面截图](../images/tutorial-screenshots/cloud-04.webp)
 
 
 如果使用手机，打开 Codex 后也可以选择已有的云端环境。不过，手机端目前不能创建新环境。如果还没有可用的环境，需要先在网页端或桌面 App 中创建。
@@ -76,7 +76,7 @@ CLI 的使用方式见 [CLI 安装与登录](./10-cli-installation.md)，IDE 插
 
 如果是第一次使用，点击 **Create environment（创建环境）**，按照提示连接 GitHub，然后选择想让 Codex 处理的项目仓库。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012175108366.png)
+![第 2 步：创建或选择 Cloud environment的界面截图](../images/tutorial-screenshots/cloud-05.webp)
 
 
 ### 第 3 步：让 Codex 准备并测试环境
@@ -90,7 +90,7 @@ CLI 的使用方式见 [CLI 安装与登录](./10-cli-installation.md)，IDE 插
 其中，**Install script** 用来记录如何安装项目，**Start skill** 用来记录如何启动项目以及怎样确认项目已经正常运行。一般情况下，你不需要从头编写这些内容，只需要检查 Codex 生成的结果是否正确。
 
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012175237871.png)
+![第 3 步：让 Codex 准备并测试环境的界面截图](../images/tutorial-screenshots/cloud-06.webp)
 
 
 ### 第 4 步：检查并发布环境
@@ -99,7 +99,7 @@ CLI 的使用方式见 [CLI 安装与登录](./10-cli-installation.md)，IDE 插
 
 确认没有问题后，先保存设置，再点击 **Publish（发布）**。“发布环境”可以理解成保存一份已经准备好的云端开发模板。以后创建新任务时，Codex 会直接使用这份模板，不需要每次都从头安装和配置。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012182050600.png)
+![第 4 步：检查并发布环境的界面截图](../images/tutorial-screenshots/cloud-07.webp)
 
 
 如果以后修改了环境设置，需要再次发布，新的任务才能使用修改后的配置。已经开始的任务不会跟着变化，仍会保留各自原来的文件和运行状态。
@@ -108,7 +108,7 @@ CLI 的使用方式见 [CLI 安装与登录](./10-cli-installation.md)，IDE 插
 
 看到 **Environment published（环境已发布）** 后，说明云端环境已经准备完成。点击 **Start a new task（开始新任务）**，然后告诉 Codex 你想让它做什么，例如修复一个问题、添加一个功能或运行项目测试。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012182123646.png)
+![第 5 步：开始并检查任务的界面截图](../images/tutorial-screenshots/cloud-08.webp)
 
 
 开始任务时，Codex 会根据刚才发布的环境创建一个单独的工作区。你可以把它理解成复制出一份新的项目副本：这个任务中的修改不会影响其他 Cloud 任务。
@@ -157,25 +157,25 @@ Cloud 任务运行在云端，不能直接使用你电脑中的本地文件、�
 
 旧版入口：[https://chatgpt.com/codex/cloud](https://chatgpt.com/codex/cloud)
 
-![codex-cloud-connect-github-button](https://cdn.canghecode.com/codexguide/docs/images/codex-cloud-connect-github-button.png)
+![codex-cloud-connect-github-button](../images/codex-cloud-connect-github-button.png)
 
 连接成功后会进入旧版任务页面：
 
-![codex-cloud-start-task-page](https://cdn.canghecode.com/codexguide/docs/images/codex-cloud-start-task-page.png)
+![codex-cloud-start-task-page](../images/codex-cloud-start-task-page.png)
 
 ### 第 2 步：授权并选择仓库
 
 旧版 Cloud 工作流需要先完成 GitHub 授权。你可以授权全部仓库，也可以只选择特定仓库：
 
-![codex-cloud-github-repository-authorization](https://cdn.canghecode.com/codexguide/docs/images/codex-cloud-github-repository-authorization.png)
+![codex-cloud-github-repository-authorization](../images/codex-cloud-github-repository-authorization.png)
 
 ### 第 3 步：下达指令，查看任务进度
 
 下达指令后，Codex 会在云端执行任务。你可以打开任务查看执行过程、中间状态、最终回答和产出内容：
 
-![codex-cloud-repository-context-prompt](https://cdn.canghecode.com/codexguide/docs/images/codex-cloud-repository-context-prompt.png)
+![codex-cloud-repository-context-prompt](../images/codex-cloud-repository-context-prompt.png)
 
-![codex-cloud-task-progress-result](https://cdn.canghecode.com/codexguide/docs/images/codex-cloud-task-progress-result.png)
+![codex-cloud-task-progress-result](../images/codex-cloud-task-progress-result.png)
 
 ---
 

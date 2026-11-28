@@ -35,11 +35,11 @@ description: "Codex Chrome 浏览器插件案例，说明如何让 AI 控制浏�
 2. 按引导完成浏览器侧的插件安装或连接配置。
 3. 回到任务中，明确描述目标网页、搜索词和预期输出。
 
-![chrome-codex-extension-page-summary-prompt](https://cdn.canghecode.com/codexguide/docs/images/chrome-codex-extension-page-summary-prompt.png)
+![chrome-codex-extension-page-summary-prompt](../images/chrome-codex-extension-page-summary-prompt.png)
 
 第一次点击后会跳转到浏览器插件安装页，点击添加扩展即可
 
-![chrome-web-store-codex-extension](https://cdn.canghecode.com/codexguide/docs/images/chrome-web-store-codex-extension.png)
+![chrome-web-store-codex-extension](../images/chrome-web-store-codex-extension.png)
 
 ## 任务示例
 
@@ -56,7 +56,7 @@ description: "Codex Chrome 浏览器插件案例，说明如何让 AI 控制浏�
 3. 进入相关结果页。
 4. 把它认为最合适的结果链接返回给你。
 
-![chrome-codex-extension-summary-result](https://cdn.canghecode.com/codexguide/docs/images/chrome-codex-extension-summary-result.png)
+![chrome-codex-extension-summary-result](../images/chrome-codex-extension-summary-result.png)
 
 ## 你要重点检查什么
 

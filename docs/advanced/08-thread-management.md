@@ -12,7 +12,7 @@ description: "Codex 线程管理指南：解释 thread、worktree、handoff 和 
 
 这种方式适合长期任务、后台跟进和多路线探索。每个 Subagent 都在独立的 agent thread 中工作：探索记录、测试输出等中间过程保留在子线程中，主线程只接收汇总后的结果，从而减少上下文污染。
 
-![Codex 线程与 Subagent 管理示例](https://cdn.canghecode.com/codexguide/docs/images/codex-auto-thread-management-tools-watermarked-small.png)
+![Codex 线程与 Subagent 管理示例](../images/codex-auto-thread-management-tools-watermarked-small.png)
 
 ## 四个概念
 

@@ -271,7 +271,7 @@ Linux 和 WSL2 是否支持相同的桌面操作能力，要根据当前安装�
 
 Appshots 可以把电脑当前打开的窗口发送给 ChatGPT 或 Codex。你可以把它理解成给当前窗口拍一张“带文字信息的快照”：Codex 不仅能看到窗口画面，还可能读取应用提供的文字内容。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261013113220298.png)
+![应用快照作为对话附件](../images/tutorial-screenshots/platforms-01.webp)
 
 例如，程序弹出一条很难描述的错误信息时，你可以先打开错误窗口，再使用 Appshots 把画面交给 Codex 分析，不需要自己逐字复制报错。
 
@@ -282,7 +282,7 @@ macOS 和 Windows 都支持 Appshots，但默认快捷键不同：
 
 第一次在 macOS 中使用时，系统可能要求开启“屏幕与系统音频录制”和“辅助功能”权限。前者让 Appshots 获取窗口画面，后者帮助它读取窗口中可以识别的文字。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261013113120055.png)
+![启用应用快照的确认窗口](../images/tutorial-screenshots/platforms-02.webp)
 
 ::: tip 注意保护隐私
 使用 Appshots 前，先检查当前窗口中有没有密码、密钥、聊天记录或其他隐私信息。Appshots 会把窗口画面和其中可读取的文字一起发送给 ChatGPT。
@@ -304,7 +304,7 @@ Computer History 会记录你允许访问的应用和网站活动，并将这些
 
 开启方式、记录范围和隐私提醒，见 [Computer History：找回最近在电脑上做过的事](../advanced/13-computer-history.md)。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261013113605318.png)
+![启用电脑历史记录的入口](../images/tutorial-screenshots/platforms-03.webp)
 
 
 ### Record & Replay

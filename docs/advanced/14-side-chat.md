@@ -15,9 +15,7 @@ Codex 正在迁移文档索引，你想问“这条旧路由为什么需要保�
 只解释这条旧路由的用途。请指出一个真实会受影响的入口，最后用一句话总结建议。
 ```
 
-![OpenAI 官方移动端示例，选中文字后出现 Ask in side chat](https://learn.chatgpt.com/images/blog/mastering-codex-remote-side-chat.jpg)
-
-上图是 OpenAI 官方移动端示例。桌面端的位置和操作名称以当前界面为准。
+OpenAI 的侧聊示例展示了如何在手机上选中文字并打开 **Ask in side chat**。桌面端的位置和操作名称以当前界面为准。见 [OpenAI 官方侧聊示例](https://learn.chatgpt.com/blog/mastering-codex-remote-for-engineering#3-use-side-chats-as-a-branch-of-thought)。
 
 ## 用 Add to task 把结果带回去
 
@@ -34,4 +32,4 @@ Codex 正在迁移文档索引，你想问“这条旧路由为什么需要保�
 
 发送前看主任务输入框的引用，发送后看消息是否出现在主任务，以及 Codex 是否按你写的动作继续。若只是想复用另一个独立任务里的决定，可以直接 [引用其他对话](./15-reference-chats.md)。
 
-官方参考（2026-11-25 核对）[侧聊示例](https://learn.chatgpt.com/blog/mastering-codex-remote-for-engineering#3-use-side-chats-as-a-branch-of-thought) · [桌面端斜杠命令](https://learn.chatgpt.com/docs/app/slash-commands) · [Quick Chat 与 Codex](https://learn.chatgpt.com/docs/projects?surface=app#use-quick-chat-for-a-quick-question)
+官方参考（2026-11-25 核对）[桌面端斜杠命令](https://learn.chatgpt.com/docs/app/slash-commands) · [Quick Chat 与 Codex](https://learn.chatgpt.com/docs/projects?surface=app#use-quick-chat-for-a-quick-question)

@@ -55,7 +55,7 @@ Prompt caching 可以理解为：模型服务端会记住你最近用过的一�
 
 缓存并不是从任意长度开始生效。根据最新规则，GPT-5.6 及更新模型的提示词前缀至少需要达到 **1,024 token**，才有资格进入缓存；更早模型的最低长度会随模型和请求设置而变化。达到最低长度也不代表一定命中，后续请求仍需满足前缀匹配及缓存有效期等条件。具体规则参见官方 [Prompt Caching](https://developers.openai.com/api/docs/guides/prompt-caching)。
 
-![](https://cdn.canghecode.com/yanyan/20261010144237031.png)
+![Prompt caching 是什么的界面截图](../images/tutorial-screenshots/cost-context-01.webp)
 
 | 类型                  | 含义                                           | 费用  |
 | ------------------- | -------------------------------------------- | --- |

@@ -14,7 +14,7 @@ description: "Codex 基本组成说明，介绍对话、项目、本地文件夹
 
 打开 ChatGPT 桌面 App 后，可以选择使用 ChatGPT 或 Codex。ChatGPT 更适合日常问答，Codex 则更适合处理需要读取、创建或修改文件的任务，例如写代码、改文档和整理资料。
 
-![在 ChatGPT 与 Codex 之间切换](https://cdn.canghecode.com/yanyan/20261012142438748.png)
+![在 ChatGPT 与 Codex 之间切换](../images/tutorial-screenshots/app-overview-01.webp)
 
 ### ChatGPT 页面
 
@@ -27,7 +27,7 @@ description: "Codex 基本组成说明，介绍对话、项目、本地文件夹
 工作区上方可以选择 **聊天** 或 **工作**。如果只是提问、讨论想法，可以使用聊天；如果希望 ChatGPT 创建文档、整理文件或完成一项明确的任务，可以使用工作。
 
 确定使用方式后，就可以在下方的输入框中描述需求。需要时，还可以添加文件、选择项目、调用插件、切换模型或调整权限。
-![ChatGPT 页面主要区域](https://cdn.canghecode.com/yanyan/20261012142818105.png)
+![ChatGPT 页面主要区域](../images/tutorial-screenshots/app-overview-02.webp)
 
 ### Codex 页面
 
@@ -41,7 +41,7 @@ description: "Codex 基本组成说明，介绍对话、项目、本地文件夹
 
 选好工作位置后，在中间的输入框中说明想完成的任务。输入框还可以添加上下文、切换模型和调整权限，后面会分别介绍这些功能。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012143149412.png)
+![Codex 页面及新对话入口](../images/tutorial-screenshots/app-overview-03.webp)
 
 
 ::: tip 截图仅供定位
@@ -56,7 +56,7 @@ Codex 更新较快。如果截图中的按钮名称或位置与当前客户端�
 
 这种对话会保存聊天记录，但不会自动使用其他项目里的文件和要求。下次新建对话时，如果还需要这些内容，就要重新提供。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012143511556.png)
+![从无项目对话开始](../images/tutorial-screenshots/app-overview-04.webp)
 
 ### ChatGPT 项目
 
@@ -66,11 +66,11 @@ Codex 更新较快。如果截图中的按钮名称或位置与当前客户端�
 
 创建项目时，先切换到 **ChatGPT**，再在左侧对话侧边栏中找到 **项目**，点击旁边的 **`+`**。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012144115644.png)
+![创建 ChatGPT 项目](../images/tutorial-screenshots/app-overview-05.webp)
 
 输入项目名称并完成创建后，点击项目名称即可进入。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012144040593.png)
+![从侧栏打开 ChatGPT 项目](../images/tutorial-screenshots/app-overview-06.webp)
 
 需要注意的是，ChatGPT 项目只能使用上传或连接到项目中的资料。它**不是电脑里的文件夹**，也不会自动读取电脑上的文件。
 
@@ -80,14 +80,14 @@ Codex 更新较快。如果截图中的按钮名称或位置与当前客户端�
 
 创建本地项目时，选择电脑上的一个文件夹，Codex 就会把这个文件夹作为当前的工作范围。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012144312370.png)
+![为本地项目添加工作目录](../images/tutorial-screenshots/app-overview-07.webp)
 
 
 例如，打开网站项目所在的文件夹后，可以让 Codex 修改网站代码；打开存放文档的文件夹后，可以让它整理或更新其中的文档。
 
 Codex 只能在当前权限允许的范围内读取、创建和修改文件。因为 Codex 的修改会直接保存到本地文件中，所以开始任务前，要先确认自己选择了正确的文件夹。
 
-![Project 工作区界面](https://cdn.canghecode.com/codexguide/docs/images/codex-app-project-workspace-selection.png)
+![Project 工作区界面](../images/codex-app-project-workspace-selection.png)
 
 
 看到这里，只需要记住下面三个区别：
@@ -105,7 +105,7 @@ Codex 的对话框主要包含以下几类控制：
 3. **选择工作位置**：指定无项目对话、本地项目、Local 或 Worktree 等运行位置。
 4. **控制权限**：决定 Codex 可以读写哪些文件、是否可以联网，以及哪些操作需要审批。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012144712080.png)
+![输入框中的文件、上下文和模型选项](../images/tutorial-screenshots/app-overview-08.webp)
 
 
 ## 权限与运行环境
@@ -117,7 +117,7 @@ Codex 的对话框主要包含以下几类控制：
 
 Auto-review 只负责判断某个操作是否可以继续，不会扩大 Codex 原本能够访问的范围。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012145002826.png)
+![Codex 权限菜单](../images/tutorial-screenshots/app-overview-09.webp)
 
 ::: warning 先使用较小权限
 初次使用时，保留默认权限即可。只有任务确实需要时，再开放网络、工作区外文件或电脑操控权限。完全访问权限限制更少，但误操作和敏感信息泄露的风险也会更高。
@@ -131,15 +131,15 @@ Auto-review 只负责判断某个操作是否可以继续，不会扩大 Codex �
 
 **Skill 像上新 SOP。** 它规定先核对款号和材质，再查主图和库存，最后按模板交付。一个 Skill 可以附带模板、示例、脚本和参考资料。Codex 可以按任务匹配，也可以在对话框里用 `$skill-name` 显式调用。
 
-![Codex 的 Skill 入口](https://cdn.canghecode.com/yanyan/20261012145056388.png)
+![Codex 的 Skill 入口](../images/tutorial-screenshots/app-overview-10.webp)
 
 ### Plugins
 
 **Plugin 像门店安装的进销存功能包。** 从使用者角度看，插件是接入外部服务的常用入口。装好对应插件并授权后，就能在 Codex 里用 Figma、Notion 等服务提供的能力。插件也可以打包上新 SOP 这类 Skill，或提供本地工具、MCP 服务器和 Hooks。具体能做什么，打开插件详情看它包含的能力和权限。
 
-![Codex 的插件入口](https://cdn.canghecode.com/yanyan/20261012145149497.png)
+![Codex 的插件入口](../images/tutorial-screenshots/app-overview-11.webp)
 
-![Codex 的插件详情示例](https://cdn.canghecode.com/yanyan/20261012145240227.png)
+![Codex 的插件详情示例](../images/tutorial-screenshots/app-overview-12.webp)
 
 ### MCP
 
@@ -151,13 +151,13 @@ Auto-review 只负责判断某个操作是否可以继续，不会扩大 Codex �
 
 如果一项工作需要定期重复，例如每天整理资料、每周生成报告，可以把它设置为 Scheduled task（定时任务）。到达设定时间后，Codex 会自动执行任务，并把结果保存在任务记录或原来的对话中。定时任务也可以调用已经配置好的 Skills 和 Plugins。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012145504068.png)
+![从侧栏打开定时任务](../images/tutorial-screenshots/app-overview-13.webp)
 
 创建定时任务时，需要指定它在哪个项目中运行。如果选择的是普通文件夹，Codex 会直接处理这个文件夹里的内容；如果选择的是 Git 项目，还可以让任务在独立的 Worktree 中运行，避免影响正在修改的文件。
 
 定时任务如果需要读取电脑里的文件，运行时电脑必须保持开机，并且 ChatGPT 桌面 App 不能退出。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012145533815.png)
+![设置定时任务的时间和频率](../images/tutorial-screenshots/app-overview-14.webp)
 
 
 ::: warning 无人值守任务要限制权限
@@ -170,11 +170,11 @@ Auto-review 只负责判断某个操作是否可以继续，不会扩大 Codex �
 
 打开 App 菜单并点击 **Settings** 即可进入；也可以使用 `Cmd` + `,`（macOS）或 `Ctrl` + `,`（Windows）快捷键直接打开。
 
-![设置入口](https://cdn.canghecode.com/codexguide/docs/images/codex-app-profile-menu-settings-billing.png)
+![设置入口](../images/codex-app-profile-menu-settings-billing.png)
 
 设置界面左侧是分类菜单，包含常规、外观、个性化和工具集成等选项。点击任一分类后，右侧会显示对应的设置内容，刚开始使用时保持默认即可。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012145709175.png)
+![设置面板的侧栏与常规选项](../images/tutorial-screenshots/app-overview-15.webp)
 
 
 ### 常规、通知与外观
@@ -189,7 +189,7 @@ Auto-review 只负责判断某个操作是否可以继续，不会扩大 Codex �
 刚开始使用时保持默认即可。如果需要让本地任务长时间运行，可以开启“运行期间防止休眠”；其他选项按自己的使用习惯调整。
 :::
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012150105307.png)
+![常规设置与外观选项](../images/tutorial-screenshots/app-overview-16.webp)
 
 ### 个性化、指令与记忆
 
@@ -207,7 +207,7 @@ Memories 与聊天记录、个人指令并不是一回事。具体的开启方�
 不要在个人指令或记忆中填写密码、密钥、身份证号码等敏感内容。
 :::
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012150209626.png)
+![设置个性化指令和记忆](../images/tutorial-screenshots/app-overview-17.webp)
 
 ### Browser 与 Computer Use
 
@@ -220,7 +220,7 @@ Memories 与聊天记录、个人指令并不是一回事。具体的开启方�
 
 macOS 和 Windows 的 Computer Use 运行方式并不完全相同，具体区别见 [Computer Use 的工作方式不同](./15-platforms.md#computer-use-的工作方式不同)。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012150446285.png)
+![电脑操控与各应用的权限开关](../images/tutorial-screenshots/app-overview-18.webp)
 
 
 ::: warning 谨慎开放电脑权限
@@ -235,19 +235,19 @@ Codex 可能会看到网页账号和电脑里的文件。只开放当前任务�
 
 你可以在这里设置分支名称、提交方式等选项，让 Codex 按照项目原有的 Git 习惯工作。如果还不了解 Git，保持默认设置即可。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012150802927.png)
+![Git 设置](../images/tutorial-screenshots/app-overview-19.webp)
 
 **环境设置**用于告诉 Codex 打开项目后要先做哪些准备。
 
 例如，有些代码项目需要先安装依赖，才能启动项目或运行测试。把这些步骤配置好后，Codex 每次进入这个项目时就可以自动完成准备工作，不需要反复输入相同的命令。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012150909085.png)
+![列出各项目的 Worktree](../images/tutorial-screenshots/app-overview-20.webp)
 
 **Worktree**可以理解为给代码项目准备一个独立的工作副本。
 
 假如你正在修改一个功能，又想让 Codex 同时处理另一个任务，就可以让 Codex 在 Worktree 中工作。这样，两边的修改会暂时分开，不容易互相影响。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012150824737.png)
+![Worktree 清理和保留数量设置](../images/tutorial-screenshots/app-overview-21.webp)
 
 这里的 **Local** 指平时直接使用的项目文件夹，**Worktree** 则是为某个任务单独创建的工作区。需要时，Codex 可以将同一个对话在两者之间移动，让你继续检查或处理已经完成的修改。
 
@@ -259,7 +259,7 @@ Codex 可能会看到网页账号和电脑里的文件。只开放当前任务�
 
 已完成但还需要保留记录的对话可以归档。归档不会立即删除对话，之后仍可从设置中的 Archived chats 恢复。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012151119717.png)
+![查看已归档对话](../images/tutorial-screenshots/app-overview-22.webp)
 
 ## 下一步
 

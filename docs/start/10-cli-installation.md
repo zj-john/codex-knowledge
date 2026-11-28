@@ -33,7 +33,7 @@ node -v
 npm -v
 ```
 
-![codex-cli-prerequisite-version-check](https://cdn.canghecode.com/codexguide/docs/images/codex-cli-prerequisite-version-check.png)
+![codex-cli-prerequisite-version-check](../images/codex-cli-prerequisite-version-check.png)
 
 ## 安装 CLI
 
@@ -75,7 +75,7 @@ Windows 现在可以原生运行 Codex，不再必须依赖 WSL2。
 codex --version
 ```
 
-![codex-cli-version-check](https://cdn.canghecode.com/codexguide/docs/images/codex-cli-version-check.png)
+![codex-cli-version-check](../images/codex-cli-version-check.png)
 
 ## 登录方式
 
@@ -100,7 +100,7 @@ printenv OPENAI_API_KEY | codex login --with-api-key
 
 需要注意，API Key 登录产生的用量不会从 ChatGPT 套餐额度中扣除。无论选择哪种方式，最终可用功能还可能受到账号计划、工作区权限和组织策略的影响，详情以 [身份验证文档](https://learn.chatgpt.com/docs/auth) 为准。
 
-![codex-cli-login-account-selection](https://cdn.canghecode.com/codexguide/docs/images/codex-cli-login-account-selection.png)
+![codex-cli-login-account-selection](../images/codex-cli-login-account-selection.png)
 
 ## 第一次只读任务
 
@@ -125,7 +125,7 @@ codex
 
 如果想进一步限制 Codex，可以在 CLI 中运行 `/permissions`，查看并调整当前会话的操作权限。等到正式修改代码时，建议先创建一个 Git 检查点，方便出现问题后回退。
 
-![codex-cli-readonly-first-task](https://cdn.canghecode.com/codexguide/docs/images/codex-cli-readonly-first-task.png)
+![codex-cli-readonly-first-task](../images/codex-cli-readonly-first-task.png)
 
 ## 安装失败时怎么判断
 

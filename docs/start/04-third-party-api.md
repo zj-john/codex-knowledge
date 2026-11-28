@@ -29,7 +29,7 @@ Codex 默认最稳妥的使用方式，是通过官方 ChatGPT / OpenAI 账号�
 
 这种是没办法使用 Codex APP 的插件功能的，可以看看方案二可以使用插件功能。
 
-![](https://cdn.canghecode.com/blog/20260529172147.png)
+![使用第三方 API 时的 Codex 界面](../images/tutorial-screenshots/third-party-api-01.webp)
 
 手动配置的核心，是编辑本机的：
 
@@ -44,7 +44,7 @@ cp ~/.codex/config.toml ~/.codex/config.toml.backup
 cp ~/.codex/auth.json ~/.codex/auth.json.backup
 ```
 
-![](https://cdn.canghecode.com/blog/20260529165811.png)
+![本地 Codex 目录中的两个配置文件](../images/tutorial-screenshots/third-party-api-02.webp)
 
 ### 两类登录思路
 
@@ -87,7 +87,7 @@ requires_openai_auth = false
 - `wire_api = "responses"` 表示 Codex 以 Responses API 的请求形态访问。
 - `requires_openai_auth = true` 表示使用已有 OpenAI / ChatGPT 登录态。
 
-![](https://cdn.canghecode.com/blog/20260529170535.png)
+![在编辑器里查看模型供应商配置](../images/tutorial-screenshots/third-party-api-03.webp)
 
 
 **第二步，打开终端输入环境变量**
@@ -96,8 +96,6 @@ requires_openai_auth = false
 ```toml
 export OPENAI_API_KEY="这里填你的key"
 ```
-
-![](https://cdn.canghecode.com/blog/20260529171249.png)
 
 **第三步，终端中启动 Codex APP**
 
@@ -113,7 +111,7 @@ open -a Codex
 
 你就可以看到已经应用到新模型了：
 
-![](https://cdn.canghecode.com/blog/20260529171601.png)
+![Codex 使用自定义模型后的界面](../images/tutorial-screenshots/third-party-api-04.webp)
 
 
 
@@ -145,7 +143,13 @@ requires_openai_auth = false
 
 打开 ~/.codex/auth.json，然后添加 OPENAI_API_KEY 为你模型服务商的API KEY：
 
-![](https://cdn.canghecode.com/blog/20260529170927.png)
+```json
+{
+  "OPENAI_API_KEY": "sk-your-api-key"
+}
+```
+
+如果文件已有其他字段，保留原有字段，只添加或更新 `OPENAI_API_KEY`。
 
 
 ### 手动配置后怎么验证
@@ -181,25 +185,25 @@ requires_openai_auth = false
 
 会有 「Codex++ 管理工具」和 「Codex++ app」两个安装包。
 
-![](https://cdn.canghecode.com/blog/ca6415f0ad1e10755f656001d16d91d5.png)
+![安装包中的 Codex++ 管理工具和应用](../images/tutorial-screenshots/third-party-api-05.webp)
 
 
 2. 安装后打开 `Codex++ 管理工具`。
 
 首次打开如果出现这个错误：
 
-![](https://cdn.canghecode.com/blog/b265fd82e492107e53dc7b0df6af553c.png)
+![macOS 首次打开管理工具的提示](../images/tutorial-screenshots/third-party-api-06.webp)
 不要慌，先打开「系统设置」-「隐私与安全性」，点击「仍要打开」：
 
-![](https://cdn.canghecode.com/blog/3e514cfc66a2a76536dbfc5c37743315.png)
+![在 macOS 隐私与安全性设置中打开管理工具](../images/tutorial-screenshots/third-party-api-07.webp)
 
 打开后就会进入到这个管理界面：
 
-![](https://cdn.canghecode.com/blog/f33b0f1f6377c237f113000a0ec0637f.png)
+![Codex++ 管理工具的概览页面](../images/tutorial-screenshots/third-party-api-08.webp)
 
 同样的方式，安装刚才安装包中的 Codex++ app。你就可以看到管理工具检测全绿了。
 
-![](https://cdn.canghecode.com/blog/e0ca6498f640c984c438527f13faf435.jpg)
+![Codex++ 管理工具检测到应用和登录状态](../images/tutorial-screenshots/third-party-api-09.webp)
 
 确认已经检测到 ChatGPT 登录状态。
 
@@ -207,31 +211,31 @@ requires_openai_auth = false
 
 选择「供应商配置」-添加供应商配置。填写自己的供应商的配置，并填写模型相关信息，注意 接入方式要选「纯API」的方式：
 
-![](https://cdn.canghecode.com/blog/d13c6d3d480af07b22cc8b7b470a45e5.jpg)
+![填写 Codex++ 供应商配置](../images/tutorial-screenshots/third-party-api-10.webp)
 
 模型列表可以选择从上游获取，如果你配置的是中转站，这里就可以用很多不同的模型了：
 
-![](https://cdn.canghecode.com/blog/0c4dd861837c8686d3135b704ae4517d.jpg)
+![从上游获取模型列表](../images/tutorial-screenshots/third-party-api-11.webp)
 
 可以看到这个工具做的就是帮你更方便的写入配置。
 
-![](https://cdn.canghecode.com/blog/9132822e751d0eccd37b79bbe0d6b3b0.jpg)
+可以在管理工具的配置预览里核对 `config.toml` 中的供应商名称和接入地址。
 
 保存后可以测试联通情况，没问题，直接选择使用：
 
-![](https://cdn.canghecode.com/blog/728d1e4564ea5f78121cae63fd94790a.jpg)
+![测试供应商连接后启用配置](../images/tutorial-screenshots/third-party-api-12.webp)
 
 3. 从 `Codex++` 入口启动 Codex，而不是从原版 Codex 入口启动。
 
-![](https://cdn.canghecode.com/blog/cb577d3e36171a7204e291500a7db9dc.jpg)
+![从管理工具启动 Codex++](../images/tutorial-screenshots/third-party-api-13.webp)
 
 重新启动后，你就能看到现在 Codex已经完全使用了我们自定义的模型供应商，并可以选择更多的模型。
 
-![](https://cdn.canghecode.com/blog/151adfc6f7cd994b58815787999a5c37.jpg)
+![使用自定义供应商时的模型列表](../images/tutorial-screenshots/third-party-api-14.webp)
 
 其中插件也可以直接使用了：
 
-![](https://cdn.canghecode.com/blog/66afdc2191cadafa60171ef81940733d.jpg)
+![通过 Codex++ 打开插件页面](../images/tutorial-screenshots/third-party-api-15.webp)
 
 根据 Codex++ README，它会写入类似这样的 provider：
 

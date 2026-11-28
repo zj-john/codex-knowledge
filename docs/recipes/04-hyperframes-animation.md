@@ -21,7 +21,7 @@ description: "Codex 与 HyperFrames 案例，说明如何用代码生成动画�
 
 打开 Codex 桌面 App 的左侧边栏，找到"**插件和技能**"。进入后搜索 **HyperFrames** 即可找到该插件，直接安装即可。
 
-![hyperframes-plugin-search](https://cdn.canghecode.com/codexguide/docs/images/hyperframes-plugin-search.png)
+![hyperframes-plugin-search](../images/hyperframes-plugin-search.png)
 
 假设你要做一条新品耳饰短片。HyperFrames 的 **Skill** 像一份视频制作流程单，写着怎样组织镜头、字幕和渲染步骤。**插件**像可安装的短片制作工具包，可把流程和工具一起带给团队。按你所选版本的插件详情核对实际包含的能力。 [插件与 Skill 的分工](../advanced/03-skills-plugins-mcp.md)
 
@@ -31,15 +31,15 @@ description: "Codex 与 HyperFrames 案例，说明如何用代码生成动画�
 
 我直接给了它一本书的内容，然后让它根据这本书的内容去制作视频，它就会调用这个技能去完成对应的任务。
 
-![hyperframes-book-content-prompt](https://cdn.canghecode.com/codexguide/docs/images/hyperframes-book-content-prompt.png)
+![hyperframes-book-content-prompt](../images/hyperframes-book-content-prompt.png)
 
 任务完成之后，它会告诉我们**返回本地文件的地址**，点击即可跳转查看具体内容。
 
-![hyperframes-local-output-summary](https://cdn.canghecode.com/codexguide/docs/images/hyperframes-local-output-summary.png)
+![hyperframes-local-output-summary](../images/hyperframes-local-output-summary.png)
 
 如果你仔细观察，会发现实际上它是**生成了几张 JPEG 格式的图片，然后将图片组装成视频**。大概是这样一个过程。
 
-![hyperframes-generated-frame-files](https://cdn.canghecode.com/codexguide/docs/images/hyperframes-generated-frame-files.png)
+![hyperframes-generated-frame-files](../images/hyperframes-generated-frame-files.png)
 
 第一次生成的视频可能并没有想象的那么完美，这时需要继续增加需求。
 
@@ -51,7 +51,7 @@ description: "Codex 与 HyperFrames 案例，说明如何用代码生成动画�
 
 这需要我们的耐心和一步一步的尝试。
 
-![hyperframes-refinement-prompt](https://cdn.canghecode.com/codexguide/docs/images/hyperframes-refinement-prompt.png)
+![hyperframes-refinement-prompt](../images/hyperframes-refinement-prompt.png)
 
 > **技巧：** 如果你有目标视频，可以直接把成品的视频效果发给它，让它模仿去制作，做出来的效果可能会更加符合要求。
 

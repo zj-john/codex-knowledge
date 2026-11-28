@@ -30,7 +30,7 @@ description: "AGENTS.md 项目规则指南，说明如何写入项目命令、�
 
 对于普通项目，最推荐的做法是在项目根目录创建 `AGENTS.md`。Codex 在开始处理任务前会自动读取它，并把内容作为工作上下文带入新的对话。
 
-![agents-md-editor-rule-example](https://cdn.canghecode.com/codexguide/docs/images/agents-md-editor-rule-example.png)
+![agents-md-editor-rule-example](../images/agents-md-editor-rule-example.png)
 
 若希望全局生效，可以撰写 Codex 的全局指令：
 
@@ -39,7 +39,7 @@ description: "AGENTS.md 项目规则指南，说明如何写入项目命令、�
 
 设置全局规则后，它会影响你打开的所有项目；项目级 `AGENTS.md` 只影响当前仓库。两者作用域不同，要分清。
 
-![codex-app-personalization-settings](https://cdn.canghecode.com/codexguide/docs/images/codex-app-personalization-settings.png)
+![codex-app-personalization-settings](../images/codex-app-personalization-settings.png)
 
 请确保文件名始终为 `AGENTS.md`，并确认**大小写**是否正确。否则 Codex 不会自动识别。
 

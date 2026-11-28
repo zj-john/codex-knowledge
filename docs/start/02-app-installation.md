@@ -17,7 +17,7 @@ description: "Codex 桌面 App 下载与安装教程，说明 macOS、Windows �
 
 **macOS：**
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012114511688.png)
+![ChatGPT 桌面版的 macOS 下载入口](../images/tutorial-screenshots/app-installation-01.webp)
 
 
 点击「Download for macOS」下载 `.dmg` 安装包。
@@ -28,11 +28,11 @@ description: "Codex 桌面 App 下载与安装教程，说明 macOS、Windows �
 
 **Windows：**
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012114815858.png)
+![ChatGPT 桌面版的 Windows 下载入口](../images/tutorial-screenshots/app-installation-02.webp)
 
 Windows 用户点击对应的下载按钮，下载完成后运行安装程序，按提示完成安装。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012114918170.png)
+![Microsoft Store 中已安装的 ChatGPT](../images/tutorial-screenshots/app-installation-03.webp)
 
 
 如果点击后微软商店打不开、白屏，或一直卡在「获取」/「正在安装」，可以考虑下面的离线安装方式。核心思路是不走微软商店客户端，直接从微软服务器解析 Codex 安装包，再手动安装。
@@ -52,7 +52,7 @@ Add-AppxPackage -Path ".\Codex.msix"
 
 **Linux：**
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012115215787.png)
+![ChatGPT 桌面版的 Linux 安装选项](../images/tutorial-screenshots/app-installation-04.webp)
 
 Linux 版目前处于预览阶段，官方支持 Ubuntu 24.04/26.04 LTS、Debian 13、Fedora 43/44 和持续更新的 Arch Linux，同时提供 x64 和 ARM64 版本。请先打开 [Linux 官方安装文档](https://learn.chatgpt.com/docs/linux/linux-app)，按系统和处理器架构下载对应的安装包。
 
