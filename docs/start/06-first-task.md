@@ -60,15 +60,15 @@ description: "用 Codex 完成第一个任务的入门教程，带你选择工�
 交付时告诉我文件路径，以及怎样在本地浏览器里查看。
 ```
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012152320084.png)
+![在 Codex 对话框中填写网页制作任务](../images/codex-first-task-prompt-input.png)
 
 任务完成后，Codex 会在对话中展示结果，同时将生成的文件写入工作目录。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012152929132.png)
+![任务完成后，Codex 显示 index.html 的保存位置和打开入口](../images/codex-first-task-completion.png)
 
 打开生成的 `index.html`，确认浏览器显示标题和三个节点。缩窄窗口看文字是否仍能读。回到项目文件夹，只应看到这个练习所需的改动。
 
-![image.png](https://cdn.canghecode.com/yanyan/20261012152840402.png)
+![在内置浏览器中预览生成的 AI 发展时间线](../images/codex-first-task-browser-preview.png)
 
 
 ## 第五步：逐步迭代
