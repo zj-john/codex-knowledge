@@ -108,7 +108,7 @@ Codex 会在每次新运行或启动 TUI 会话时重新构建指令链，因此
 
 ### 使用场景
 
-下面这些内容适合放在本地私有规则里：
+把跨项目通用的个人偏好放在 Codex 主目录的 `AGENTS.md`（默认 `~/.codex/AGENTS.md`）；同一位置若有非空的 `AGENTS.override.md`，全局层会优先读取 override。只对某个项目的一次任务生效的本机路径或临时约束，直接写在任务请求里。常见的个人信息和偏好包括：
 
 - 本机缓存、SDK、脚本或临时目录路径。
 - 个人常用命令、别名、编辑器习惯。
@@ -121,9 +121,9 @@ Codex 会在每次新运行或启动 TUI 会话时重新构建指令链，因此
 | --- | --- | --- |
 | `AGENTS.md` | 团队共享的项目规则、命令、边界和交付要求 | 可以提交 |
 | `AGENTS.override.md` | Codex 官方识别的覆盖文件，适合临时覆盖同目录规则 | 通常不提交，除非团队明确约定 |
-| `AGENTS.local.md` | 个人本地偏好、私有路径和临时规则 | 应加入 ignore |
+| `AGENTS.local.md` | 自定义文件名，Codex 不会默认读取 | 存放私有内容时加入 ignore |
 
-需要注意：`AGENTS.local.md` 不是 Codex 默认识别的标准文件名。如果你想让 Codex 读取它，需要借助 hooks、社区工具（见下方推荐），或在配置中把它加入 fallback 文件名。
+在项目的同一目录，Codex 只选一份规则：先找非空的 `AGENTS.override.md`，再找非空的 `AGENTS.md`，最后才查找 `project_doc_fallback_filenames` 里配置的文件。`AGENTS.local.md` 即使加进 fallback，也不会和同目录的团队规则叠加。Git 是否忽略文件，不影响 Codex 的选择。若已把个人偏好写进仓库根目录的 override，可先备份并移出这个文件，再开新会话确认团队规则已恢复。
 
 无论是否使用本地规则，都应遵守：
 
@@ -145,7 +145,7 @@ Follow that prompt in Codex to install codex-agents-local.
 ```
 
 ::: warning 社区工具提示
-`codex-agents-local` 不是 Codex 官方功能。安装前请检查脚本会改哪些文件、会启用哪些 hooks、是否符合你的团队安全要求。
+`codex-agents-local` 不是 Codex 官方功能。安装前请检查脚本会改哪些文件、会启用哪些 hooks、是否符合你的团队安全要求。如果工具会生成项目目录的 override，先确认它保留了同目录的团队规则，再用新会话验证。
 :::
 
 安装或修改本地规则后，可以用这些命令检查状态：
